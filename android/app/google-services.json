@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740879023079",
+    "project_id": "kigali-directory-app-5bf0a",
+    "storage_bucket": "kigali-directory-app-5bf0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740879023079:android:937b4244e12e9d3a2adb42",
+        "android_client_info": {
+          "package_name": "com.example.kigali_directory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIXewN5v5Nl1zgWZdwdncN2DZnMSHmlxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
